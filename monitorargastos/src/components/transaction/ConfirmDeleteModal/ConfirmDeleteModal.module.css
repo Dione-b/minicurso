@@ -1,0 +1,9 @@
+.text {
+  font-size: var(--text-md);
+}
+
+.name {
+  margin-top: var(--space-2);
+  font-weight: 600;
+  color: var(--color-text);
+}

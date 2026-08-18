@@ -1,0 +1,9 @@
+# Binaries
+encurtador
+encurtador.exe
+
+# Database
+*.db
+
+# Env
+.env
